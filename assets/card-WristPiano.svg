@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 132" width="412" height="132" role="img">
+<defs>
+<linearGradient id="bg412x132" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1436"/><stop offset="1" stop-color="#060918"/></linearGradient>
+<clipPath id="clip"><rect width="412" height="132" rx="14"/></clipPath>
+</defs>
+<style>
+@keyframes in{from{opacity:0}}
+@keyframes out{to{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes tw{50%{opacity:.2}}
+@keyframes blink{50%{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}1.5%{opacity:1}9%{transform:translate(-320px,160px);opacity:0}100%{transform:translate(-320px,160px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#clip)">
+<rect width="412" height="132" fill="url(#bg412x132)"/>
+<circle cx="216.1" cy="0.6" r="1.2" fill="#fff" opacity="0.2"/><circle cx="20.7" cy="63.9" r="0.6" fill="#fff" opacity="0.4" style="animation:tw 2.7s 4.2s ease-in-out infinite"/><circle cx="305" cy="9.5" r="0.7" fill="#fff" opacity="0.3" style="animation:tw 4s 4.7s ease-in-out infinite"/><circle cx="123" cy="87.8" r="1.3" fill="#fff" opacity="0.5"/><circle cx="297.9" cy="113.8" r="0.7" fill="#fff" opacity="0.4"/><circle cx="345.7" cy="50.9" r="0.4" fill="#fff" opacity="0.4" style="animation:tw 4.6s 2.7s ease-in-out infinite"/><circle cx="6.8" cy="34.2" r="0.4" fill="#fff" opacity="0.7"/><circle cx="78.7" cy="92.5" r="0.6" fill="#fff" opacity="0.5"/><circle cx="40.6" cy="33.5" r="1.5" fill="#fff" opacity="0.3" style="animation:tw 4.5s 1.3s ease-in-out infinite"/><circle cx="259.7" cy="13.5" r="1.2" fill="#fff" opacity="0.5" style="animation:tw 2.7s 4.9s ease-in-out infinite"/><circle cx="130.7" cy="10.5" r="0.4" fill="#fff" opacity="0.2"/><circle cx="210.2" cy="51.2" r="0.4" fill="#fff" opacity="0.4"/><circle cx="93.5" cy="62.5" r="0.4" fill="#fff" opacity="0.6"/><circle cx="129.5" cy="49.1" r="0.6" fill="#fff" opacity="0.5"/><circle cx="129.8" cy="7.5" r="0.9" fill="#fff" opacity="0.3"/><circle cx="132.8" cy="88" r="1.4" fill="#fff" opacity="0.2" style="animation:tw 4.9s 4.7s ease-in-out infinite"/><circle cx="270.4" cy="104.2" r="0.4" fill="#fff" opacity="0.5"/><circle cx="309.5" cy="19.5" r="0.4" fill="#fff" opacity="0.6" style="animation:tw 4.1s 0.8s ease-in-out infinite"/><circle cx="395.3" cy="83.8" r="1.3" fill="#fff" opacity="0.6"/><circle cx="378.1" cy="44.4" r="0.4" fill="#fff" opacity="0.2"/><circle cx="161.2" cy="87" r="1" fill="#fff" opacity="0.6" style="animation:tw 5.4s 1.4s ease-in-out infinite"/><circle cx="373.1" cy="71.1" r="0.7" fill="#fff" opacity="0.5"/>
+<text x="24" y="38" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" fill="#7dd3fc">WristPiano</text>
+
+<text x="24" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#8f9ac4">Apple Watch 敲桌面弹琴 Demo：加速度计/陀螺仪识别敲击</text><text x="24" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#8f9ac4">与手指</text>
+<circle cx="29" cy="110" r="5" fill="#F05138"/><text x="41" y="114" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#e8ecff">Swift</text>
+</g>
+<rect x=".5" y=".5" width="411" height="131" rx="14" fill="none" stroke="#243056"/>
+</svg>
