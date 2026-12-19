@@ -1,88 +1,34 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,45:0b2a4a,100:00d4ff&text=辰ing&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=AI%20Agent%20Builder%20%C2%B7%20Open%20Source%20Explorer&descAlignY=57&descSize=18&animation=fadeIn" alt="辰ing — AI Agent Builder" />
+<img width="100%" src="assets/hero.svg" alt="辰ing — AI Agent Builder · Open Source Explorer · Wuhan, China" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+agents+that+act%2C+remember%2C+and+grow.;Turning+ideas+into+reliable+developer+tools.;Go+%C3%97+TypeScript+%C3%97+AI+Infrastructure.)](https://git.io/typing-svg)
+<img width="100%" src="assets/terminal.svg" alt="An agent inspecting this profile: contributions, merged upstream pull requests and tech stack. Verdict: ships things, likes cats." />
 
-<a href="https://github.com/MoYiC6?tab=followers"><img src="https://img.shields.io/github/followers/MoYiC6?style=for-the-badge&logo=github&label=Followers&color=0ea5e9&labelColor=0f172a" alt="GitHub followers" /></a>
-<a href="https://github.com/MoYiC6?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-Builder-22d3ee?style=for-the-badge&logo=github&labelColor=0f172a" alt="Open source builder" /></a>
-<img src="https://komarev.com/ghpvc/?username=MoYiC6&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile views" />
+<img width="720" src="assets/developer-cat.jpg" alt="A developer cat surrounded by favorite tools and technologies" />
 
-</div>
+<img width="100%" src="assets/sky.svg" alt="Contribution sky: one star per day over the last year, brighter means more contributions" />
 
-## `$ whoami`
+<a href="https://github.com/MoYiC6/fanqie-desktop"><img width="49%" src="assets/card-fanqie-desktop.svg" alt="fanqie-desktop" /></a>
+<a href="https://github.com/MoYiC6/airpods-mouse"><img width="49%" src="assets/card-airpods-mouse.svg" alt="airpods-mouse" /></a>
+<a href="https://github.com/MoYiC6/WristPiano"><img width="49%" src="assets/card-WristPiano.svg" alt="WristPiano" /></a>
+<a href="https://github.com/MoYiC6/omp-web"><img width="49%" src="assets/card-omp-web.svg" alt="omp-web" /></a>
 
-```yaml
-name: 辰ing
-location: Wuhan, China
-interests: [AI, Open Source, New Tools, Cats]
-currently: Staying curious and making things
-motto: Build, learn, and enjoy the process
-```
+<br />
 
+<sub>MERGED UPSTREAM</sub>
 
+[models.dev](https://github.com/anomalyco/models.dev/pulls?q=author%3AMoYiC6+is%3Amerged) ·
+[9router](https://github.com/decolua/9router/pulls?q=author%3AMoYiC6+is%3Amerged) ·
+[openclaw-control-center](https://github.com/TianyiDataScience/openclaw-control-center/pulls?q=author%3AMoYiC6+is%3Amerged) ·
+[KimiCodeBar](https://github.com/xifandev/KimiCodeBar/pulls?q=author%3AMoYiC6+is%3Amerged) ·
+[ViceMe-AI/cli](https://github.com/ViceMe-AI/cli/pulls?q=author%3AMoYiC6+is%3Amerged)
 
-<div align="center">
-  <img width="720" src="assets/developer-cat.jpg" alt="A developer cat surrounded by favorite tools and technologies" />
-</div>
+<br />
 
-
-### Open Source Contributions
-
-向 AI 模型目录、Coding Agent 工具链与 AI Gateway 等项目提交贡献，包括 models.dev、CLIProxyAPI、OpenClaw Control Center 等。
-
-`Open Source` `AI Tooling` `Pull Requests`
-
-</td>
-</tr>
-</table>
-
-## Talk with Me
-
-- AI Agents, Agent Skills, and coding-agent workflows
-- Go and TypeScript developer tooling
-- CLI design and agent infrastructure
-- Cool product ideas worth shipping
-
-## Tools I Use
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=go,ts,js,python,vue,nextjs,nestjs,nodejs,postgres,redis,docker,git,github,linux,vscode&perline=15" alt="Technology stack" />
-
-</div>
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MoYiC6&theme=github_dark" alt="GitHub profile details" />
-
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MoYiC6&theme=github_dark" alt="GitHub statistics" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MoYiC6&theme=github_dark" alt="Repositories per language" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoYiC6&bg_color=0d1117&color=94a3b8&line=0ea5e9&point=22d3ee&area=true&hide_border=true" alt="Contribution activity graph" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoYiC6/MoYiC6/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MoYiC6/MoYiC6/output/github-contribution-grid-snake.svg" />
-  <img width="95%" src="https://raw.githubusercontent.com/MoYiC6/MoYiC6/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</picture>
-
-</div>
-
-## Let's Connect
-
-<div align="center">
-
-<a href="mailto:lubowitzvhdyx73@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://github.com/MoYiC6"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
-<a href="https://github.com/ViceMe-AI"><img src="https://img.shields.io/badge/ViceMe_AI-0f172a?style=for-the-badge&logo=probot&logoColor=22d3ee" alt="ViceMe AI" /></a>
-
-<br /><br />
+[Email](mailto:lubowitzvhdyx73@gmail.com) · [GitHub](https://github.com/MoYiC6) · [ViceMe AI](https://github.com/ViceMe-AI)
 
 <sub>Open to interesting ideas, meaningful collaboration, and building things that should exist.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:050816,45:0b2a4a,100:00d4ff" alt="Footer" />
+<sub>No third-party widgets — every pixel above is drawn daily by <a href="scripts/generate.mjs">a script in this repo</a>.</sub>
 
 </div>
